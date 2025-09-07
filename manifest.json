@@ -1,0 +1,16 @@
+{
+  "name": "Solana Background Monitor",
+  "short_name": "SolanaMonitor",
+  "description": "24/7 Solana token monitoring with Telegram channel scanning",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#141414",
+  "theme_color": "#00ff88",
+  "icons": [
+    {
+      "src": "https://cryptologos.cc/logos/solana-sol-logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
